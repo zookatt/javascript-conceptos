@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conceptos básicos Javascript</title>
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <h1>Conceptos básicos de JavaScript</h1>
+    <section>
+      <h2>¿Qué es JavaScript y para qué sirve?</h2>
+      <p>
+        JavaScript es un lenguaje de programación que se utiliza principalmente
+        para crear páginas web interactivas. Permite añadir comportamiento a una
+        web, como botones que responden, formularios dinámicos o animaciones.
+      </p>
+    </section>
+
+    <section>
+      <h2>Diferencias entre JavaScript y TypeScript</h2>
+      <ul>
+        <li>
+          <strong>JavaScript:</strong> lenguaje dinámico y flexible, no requiere
+          declarar tipos de datos.
+        </li>
+        <li>
+          <strong>TypeScript:</strong> es una versión de JavaScript que añade
+          tipos (por ejemplo: número, texto).
+        </li>
+        <li>
+          TypeScript ayuda a detectar errores antes de ejecutar el código.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Dónde y cómo ejecutar JavaScript</h2>
+      <ul>
+        <li><strong>Navegador:</strong> directamente en una página web.</li>
+        <button onclick="mostrarMensaje()">Mostrar mensaje</button>
+        <p id="demo"></p>
+        <li>
+          <strong>Consola:</strong> herramientas de desarrollador (F12 en el
+          navegador).
+        </li>
+        <li>
+          <strong>Node.js:</strong> permite ejecutar JavaScript fuera del
+          navegador.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Cómo vincular JavaScript con HTML</h2>
+      <p>Se usa la etiqueta <code>&lt;script&gt;</code>:</p>
+
+      <h3>Forma básica:</h3>
+      <section><code>&lt;script src="script.js"&gt;&lt;/script&gt;</code> antes de cerrar etiqueta <strong>/body</strong></pre>
+      
+       <h3>Con Defer y Async - Se usan en la etiqueta script cuando está en el head</h3>
+      <details>
+        <h3>Con defer:</h3>
+        <pre><code>&lt;script src="script.js" defer&gt;&lt;/script></code></pre>
+        <p>Ejecuta el script después de que el HTML esté cargado.</p>
+
+        <h3>Con async:</h3>
+        <pre><code>&lt;script src="script.js" async&gt;&lt;/script&gt;</code></pre>
+        <p>
+          Ejecuta el script de forma independiente mientras carga la página.
+        </p>
+      </details>
+    </section>
+    <section>
+      <h2>Console.log y debugging básico</h2>
+      <p>
+        <code>console.log()</code> se usa para mostrar información en la consola
+        del navegador.
+      </p>
+
+      <pre><code>console.log("Hola mundo");</code></pre>
+
+      <p>También puedes usar:</p>
+      <ul>
+        <li><code>console.error("Esto es un error");</code> → muestra errores</li>
+        <li><code>console.warn("Esto es una advertencia");</code> → muestra advertencias</li>
+      </ul>
+
+      <p>
+        Para abrir la consola: presiona <strong>F12</strong> en tu navegador.
+      </p>
+    </section>
+
+    
+  </body>
+</html>
